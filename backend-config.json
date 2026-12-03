@@ -1,0 +1,46 @@
+{
+  "note": "Capabilities and database rules the hosted page was published with. Re-use this when re-publishing gameapproval.html as a Claude artifact.",
+  "capabilities": {
+    "assets": {},
+    "user": {},
+    "sample": {},
+    "db": {
+      "rules": [
+        {"path": "media", "read": "view", "write": "admin"},
+        {"path": "news", "read": "view", "write": "admin"},
+        {"path": "anime", "read": "view", "write": "admin"},
+        {"path": "site", "read": "view", "write": "admin"},
+        {"path": "events", "read": "view", "write": "admin"},
+        {"path": "wstats", "read": "view", "write": "admin"},
+        {"path": "pupdates", "read": "view", "write": "admin"},
+        {"path": "pitems", "read": "view", "write": "admin"},
+        {"path": "pimages", "read": "view", "write": "admin"},
+        {"path": "psens", "read": "view", "write": "admin"},
+        {"path": "pcars", "read": "view", "write": "admin"},
+        {"path": "replies", "read": "view", "write": "admin"},
+        {"path": "approvals", "read": "view", "write": "admin"},
+        {"path": "feedback", "read": "admin", "write": "self"},
+        {"path": "feedback/{self}", "read": "view", "write": "interact"},
+        {"path": "registrations", "read": "admin", "write": "self"},
+        {"path": "registrations/{self}", "read": "view", "write": "interact"}
+      ]
+    }
+  },
+  "collections": {
+    "media": "Uploaded videos, images, documents (Watch tab)",
+    "news": "News articles",
+    "anime": "Custom anime entries",
+    "site/cfg": "Ticker, M-Pesa details, featured video, PUBG version/date/source, hidden items",
+    "events": "Events",
+    "registrations/{uid}": "Event registration (admin-readable)",
+    "approvals/{uid}": "Registration approval",
+    "feedback/{uid}": "Latest visitor feedback (admin-readable)",
+    "replies/{uid}": "Admin reply and status",
+    "wstats": "Weapon statistics with label and source",
+    "pupdates": "PUBG MOBILE announcements list",
+    "pitems": "Custom maps, attachments, ammo",
+    "pimages": "Uploaded map and weapon images",
+    "psens": "Custom sensitivity presets and weapon sensitivities",
+    "pcars": "Custom car collaboration entries"
+  }
+}
